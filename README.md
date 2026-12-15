@@ -1,3 +1,4 @@
+[![Actions Status](https://github.com/karupanerura/Time-Local-Lite/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/Time-Local-Lite/actions)
 # NAME
 
 Time::Local::Lite - It's new $module
