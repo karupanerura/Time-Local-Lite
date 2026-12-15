@@ -1,4 +1,4 @@
 name = "Time-Local-Lite"
-# badges = ["travis"]
+badges = ["github-actions/test.yml"]
 authority="cpan:KARUPA"
 
